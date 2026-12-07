@@ -443,18 +443,18 @@ FText UMillionaireGameSubsystem::UsePhoneFriend()
 
 	static const TCHAR* Sure[] =
 	{
-		TEXT("Ahoj! To je jednoduché, určite je to %s. Som si úplne istý."),
-		TEXT("Toto viem naisto! Správna odpoveď je %s. Daj na mňa."),
+		TEXT("Ahoj! To je jednoduché, určite je to {0}. Som si úplne istý."),
+		TEXT("Toto viem naisto! Správna odpoveď je {0}. Daj na mňa."),
 	};
 	static const TCHAR* Medium[] =
 	{
-		TEXT("Hmm, myslím si, že je to %s. Nie som si úplne istý, ale tipoval by som to."),
-		TEXT("Počkaj... Asi %s. Tak na sedemdesiat percent."),
+		TEXT("Hmm, myslím si, že je to {0}. Nie som si úplne istý, ale tipoval by som to."),
+		TEXT("Počkaj... Asi {0}. Tak na sedemdesiat percent."),
 	};
 	static const TCHAR* Unsure[] =
 	{
-		TEXT("Ťažká otázka... Možno %s? Ale je to skôr tip, vôbec si nie som istý."),
-		TEXT("Prepáč, toto neviem. Ak musím hádať, tak %s, ale nespoliehaj sa na mňa."),
+		TEXT("Ťažká otázka... Možno {0}? Ale je to skôr tip, vôbec si nie som istý."),
+		TEXT("Prepáč, toto neviem. Ak musím hádať, tak {0}, ale nespoliehaj sa na mňa."),
 	};
 
 	const TCHAR* Format = nullptr;
@@ -473,7 +473,7 @@ FText UMillionaireGameSubsystem::UsePhoneFriend()
 
 	bPhoneFriendUsed = true;
 	PlayOneShot(GetDefault<UMillionaireSettings>()->LifelineSound);
-	return FText::FromString(FString::Printf(Format, *Answer));
+	return FText::FromString(FString::Format(Format, { Answer }));
 }
 
 // ==================================================================== Sound
