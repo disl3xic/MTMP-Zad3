@@ -1,0 +1,52 @@
+# Unreal Engine generated folders
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Platforms/
+
+# Plugin build output
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# Template demo content - not part of the game, do not track
+Content/DemoTemplate/
+
+# Per-user developer folders
+Content/Developers/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vcxproj*
+*.xcodeproj
+*.xcworkspace
+
+# Compiled objects
+*.obj
+*.pdb
+*.dll
+*.exe
+*.lib
+*.exp
+*.ilk
+
+# Packaged builds
+Packaged/
+Windows/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
