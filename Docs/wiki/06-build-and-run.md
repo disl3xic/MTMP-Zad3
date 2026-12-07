@@ -10,7 +10,7 @@
 ```
 
 ## Spustenie
-Otvoriť `Zadanie3.uproject`, stlačiť Play.
+Otvoriť `Zadanie3.uproject` (otvorí sa mapa `L_Millionaire`), stlačiť Play. Hra začína hlavným menu.
 
 ## Balenie (package)
 JSON musí byť v Project Settings > Packaging > „Additional Non-Asset Directories to Package“ ako `Data`.

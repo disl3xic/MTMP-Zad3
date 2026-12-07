@@ -17,3 +17,23 @@
 - UBT kompiluje MSVC s `/utf-8`, preto môžu byť slovenské texty priamo v `.cpp` (UTF-8).
 - Soft referencie na zvuky v konfigurácii sa pri balení nemusia automaticky zabaliť – vo fáze 3 pridať `Content/Audio` do „Additional Asset Directories to Cook“.
 - Hudobné zvuky treba v ich nastaveniach označiť ako **Looping**, subsystém ich len spustí.
+
+## Fáza 2 – UI cez Unreal MCP
+### Rozhodnutia
+- **Možnosť B:** logika UI je v Blueprint grafoch widgetov (písaných cez MCP DSL), nie v C++ základných triedach widgetov – nebolo treba meniť hlavičky ani rebuildovať.
+- **Vlastná prázdna mapa `L_Millionaire`** s `BP_MillionaireGameMode` (bez pawnu) namiesto mapy šablóny. Mapu vytvoril študent ručne (File > New Level > Empty).
+- **„Odstúpiť“ je vľavo dole**, nie vpravo hore – v užšom okne prekrývalo tlačidlo „Telefón“ a klik spustil odstúpenie.
+
+### Úskalia (MCP a Blueprint DSL)
+- Kopírovanie `/Engine/Maps/Entry` nejde uložiť („Illegal reference to private object … Model“) – novú mapu treba vytvoriť v editore.
+- Text widgetu treba najprv označiť ako premennú (`ToggleWidgetAsVariable`), v DSL sa naň odkazuje `(Variables|WBP_X|GetNazov)`.
+- Udalosti tlačidiel: najprv `BindToEventProperty`, potom v DSL `(event OnClicked(BtnX) ...)`.
+- **Naviazanie delegáta subsystému** priamo v DSL vytvorí prázdnu custom udalosť. Funkčný postup: `create_node` „Assign <Delegát>“ (vytvorí udalosť so správnou signatúrou) → zmazať Assign uzol → v DSL `Bind Event to <Delegát>` → `connect_pins` výstup `OutputDelegate` udalosti na vstup `Delegate`. Kým nie je pin prepojený, kompilácia hlási „Event Dispatcher pin is not connected“.
+- Za `switch` v DSL nesmie nasledovať ďalší príkaz („Unreachable code after branch“) – príkazy dať pred switch.
+- Pri nejednoznačných pinoch (`SetShowMouseCursor`) použiť pomenované piny `:self pc :bShowMouseCursor true`.
+- `Set Input Mode UI Only` s widgetom, ktorý nie je fokusovateľný (UserWidget), hlási chybu – widget na fokus sa nezadáva.
+- Slot tlačidla odpovede musí mať `HAlign_Fill`, inak sa text zalamuje príliš skoro.
+- `RoundedBox` štetec kreslí obrys aj pri šírke 0, ak má farba obrysu alfa 1 – pre riadky rebríčka je alfa obrysu 0.
+- ObjectTools `set_properties` prijíma `values` ako JSON reťazec; sloty widgetov sú objekty `...:WidgetTree.<Rodič>.CanvasPanelSlot_N` (cestu vráti `GetWidgets`), nie `<Widget>.Slot`.
+- SlateInspector `Click` v PIE tlačidlo iba zameria, aktivuje ho až `PressKey Enter`.
+- Po zmene `Content/Data/Questions.json` sa editor môže pýtať na import – zvoliť „Don't Import“ (JSON nie je asset).

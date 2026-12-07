@@ -17,3 +17,11 @@
 - Build `Zadanie3Editor Win64 Development`: úspešný, bez varovaní.
 - Pridaný GitHub remote `origin`.
 - Súbory: `Source/**`, `Zadanie3.uproject`, `Content/Data/Questions.json`, `Docs/wiki/03, 04, 06, 07, 08, 09`.
+
+## 2026-12-07 – Fáza 2: UI (Unreal MCP)
+- Materiál `M_UI_Background` (radiálny prechod).
+- Widgety `WBP_MainMenu`, `WBP_Rules`, `WBP_Game`, `WBP_AudienceChart`, `WBP_PhoneFriend`, `WBP_Result` vrátane grafov (DSL cez MCP).
+- `BP_MillionaireGameMode` (bez pawnu, UI-only vstup, kurzor), mapa `L_Millionaire` (vytvoril študent), nastavená ako štartovacia mapa editora aj hry (`Config/DefaultEngine.ini`).
+- Test v PIE: menu, otázky, správna odpoveď, 50:50, Publikum, Telefón, Odstúpiť, výsledok, Hrať znova – funguje.
+- Opravy: `Set Input Mode UI Only` bez fokus widgetu, zalamovanie textu odpovedí, obrysy riadkov rebríčka, tlačidlo „Odstúpiť“ presunuté vľavo dole (prekrývalo „Telefón“).
+- Súbory: `Content/UI/**`, `Content/Blueprints/BP_MillionaireGameMode`, `Content/Maps/L_Millionaire`, `Config/DefaultEngine.ini`, `Docs/wiki/05, 06, 07, 08, 09`.
