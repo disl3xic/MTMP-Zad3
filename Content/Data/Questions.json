@@ -1,0 +1,63 @@
+{
+  "questions": [
+    { "id": 1, "difficulty": 1, "category": "Všeobecné", "question": "Koľko dní má jeden týždeň?", "answers": ["5", "6", "7", "8"], "correct": 2 },
+    { "id": 2, "difficulty": 1, "category": "Príroda", "question": "Akej farby je zrelý citrón?", "answers": ["Modrej", "Žltej", "Fialovej", "Čiernej"], "correct": 1 },
+    { "id": 3, "difficulty": 1, "category": "Príroda", "question": "Ktoré zviera mňauká?", "answers": ["Pes", "Krava", "Mačka", "Koza"], "correct": 2 },
+
+    { "id": 4, "difficulty": 2, "category": "Príroda", "question": "Koľko nôh má pavúk?", "answers": ["6", "8", "10", "4"], "correct": 1 },
+    { "id": 5, "difficulty": 2, "category": "Geografia", "question": "Ktoré mesto je hlavným mestom Slovenska?", "answers": ["Košice", "Žilina", "Bratislava", "Nitra"], "correct": 2 },
+    { "id": 6, "difficulty": 2, "category": "Veda", "question": "Ako sa nazýva zamrznutá voda?", "answers": ["Para", "Ľad", "Hmla", "Rosa"], "correct": 1 },
+
+    { "id": 7, "difficulty": 3, "category": "Všeobecné", "question": "Koľko minút má jedna hodina?", "answers": ["30", "60", "90", "100"], "correct": 1 },
+    { "id": 8, "difficulty": 3, "category": "Všeobecné", "question": "Ktorý mesiac v roku má najmenej dní?", "answers": ["Január", "Február", "Apríl", "November"], "correct": 1 },
+    { "id": 9, "difficulty": 3, "category": "Veda", "question": "Ktorá planéta je najbližšie k Slnku?", "answers": ["Venuša", "Mars", "Merkúr", "Zem"], "correct": 2 },
+
+    { "id": 10, "difficulty": 4, "category": "Geografia", "question": "Ktorý vrch je najvyšší na Slovensku?", "answers": ["Kriváň", "Lomnický štít", "Gerlachovský štít", "Rysy"], "correct": 2 },
+    { "id": 11, "difficulty": 4, "category": "Matematika", "question": "Koľko strán má šesťuholník?", "answers": ["5", "6", "7", "8"], "correct": 1 },
+    { "id": 12, "difficulty": 4, "category": "Geografia", "question": "V ktorom meste stojí Eiffelova veža?", "answers": ["Londýn", "Rím", "Paríž", "Madrid"], "correct": 2 },
+
+    { "id": 13, "difficulty": 5, "category": "Veda", "question": "Aký je chemický vzorec vody?", "answers": ["CO2", "H2O", "O2", "NaCl"], "correct": 1 },
+    { "id": 14, "difficulty": 5, "category": "Literatúra", "question": "Kto napísal drámu Rómeo a Júlia?", "answers": ["Charles Dickens", "William Shakespeare", "Victor Hugo", "Molière"], "correct": 1 },
+    { "id": 15, "difficulty": 5, "category": "Matematika", "question": "Koľko je 12 × 12?", "answers": ["124", "144", "132", "154"], "correct": 1 },
+
+    { "id": 16, "difficulty": 6, "category": "Veda", "question": "Ktorý plyn prijímajú rastliny zo vzduchu pri fotosyntéze?", "answers": ["Kyslík", "Dusík", "Oxid uhličitý", "Hélium"], "correct": 2 },
+    { "id": 17, "difficulty": 6, "category": "História", "question": "V ktorom roku vznikla samostatná Slovenská republika?", "answers": ["1989", "1993", "1918", "2004"], "correct": 1 },
+    { "id": 18, "difficulty": 6, "category": "Všeobecné", "question": "Akou menou sa na Slovensku platí od roku 2009?", "answers": ["Koruna", "Euro", "Dolár", "Forint"], "correct": 1 },
+
+    { "id": 19, "difficulty": 7, "category": "Geografia", "question": "Ktorý oceán je najväčší na Zemi?", "answers": ["Atlantický", "Indický", "Tichý", "Severný ľadový"], "correct": 2 },
+    { "id": 20, "difficulty": 7, "category": "Umenie", "question": "Kto namaľoval obraz Mona Líza?", "answers": ["Michelangelo", "Leonardo da Vinci", "Raffael", "Rembrandt"], "correct": 1 },
+    { "id": 21, "difficulty": 7, "category": "Veda", "question": "Koľko kostí má zvyčajne dospelý človek?", "answers": ["186", "206", "226", "256"], "correct": 1 },
+
+    { "id": 22, "difficulty": 8, "category": "Veda", "question": "Ktorý chemický prvok má značku Fe?", "answers": ["Fluór", "Železo", "Fosfor", "Francium"], "correct": 1 },
+    { "id": 23, "difficulty": 8, "category": "Geografia", "question": "Ktoré mesto je hlavným mestom Austrálie?", "answers": ["Sydney", "Melbourne", "Canberra", "Perth"], "correct": 2 },
+    { "id": 24, "difficulty": 8, "category": "Hudba", "question": "Kto zložil operu Figarova svadba?", "answers": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Giuseppe Verdi", "Richard Wagner"], "correct": 1 },
+
+    { "id": 25, "difficulty": 9, "category": "Literatúra", "question": "Kto kodifikoval spisovnú slovenčinu založenú na stredoslovenskom nárečí?", "answers": ["Anton Bernolák", "Ľudovít Štúr", "Ján Kollár", "Pavol Országh Hviezdoslav"], "correct": 1 },
+    { "id": 26, "difficulty": 9, "category": "Veda", "question": "Ktorá planéta je najväčšia v Slnečnej sústave?", "answers": ["Saturn", "Jupiter", "Neptún", "Urán"], "correct": 1 },
+    { "id": 27, "difficulty": 9, "category": "História", "question": "V ktorom roku pristál človek prvýkrát na Mesiaci?", "answers": ["1965", "1969", "1972", "1975"], "correct": 1 },
+
+    { "id": 28, "difficulty": 10, "category": "Veda", "question": "Aká je približná rýchlosť svetla vo vákuu?", "answers": ["300 000 km/s", "150 000 km/s", "30 000 km/s", "3 000 000 km/s"], "correct": 0 },
+    { "id": 29, "difficulty": 10, "category": "Literatúra", "question": "Kto je autorom zbierky Krvavé sonety?", "answers": ["Ivan Krasko", "Pavol Országh Hviezdoslav", "Andrej Sládkovič", "Martin Kukučín"], "correct": 1 },
+    { "id": 30, "difficulty": 10, "category": "Geografia", "question": "Ktorá je najdlhšia slovenská rieka?", "answers": ["Hron", "Váh", "Ipeľ", "Nitra"], "correct": 1 },
+
+    { "id": 31, "difficulty": 11, "category": "Veda", "question": "Aké je protónové číslo uhlíka?", "answers": ["4", "6", "8", "12"], "correct": 1 },
+    { "id": 32, "difficulty": 11, "category": "História", "question": "V ktorom roku sa začala Veľká francúzska revolúcia?", "answers": ["1689", "1776", "1789", "1815"], "correct": 2 },
+    { "id": 33, "difficulty": 11, "category": "Geografia", "question": "Ktorý štát je rozlohou najmenší na svete?", "answers": ["Monako", "San Maríno", "Vatikán", "Lichtenštajnsko"], "correct": 2 },
+
+    { "id": 34, "difficulty": 12, "category": "Geografia", "question": "Ktoré mesto je hlavným mestom Kanady?", "answers": ["Toronto", "Ottawa", "Montreal", "Vancouver"], "correct": 1 },
+    { "id": 35, "difficulty": 12, "category": "Veda", "question": "Kto objavil penicilín?", "answers": ["Louis Pasteur", "Alexander Fleming", "Robert Koch", "Edward Jenner"], "correct": 1 },
+    { "id": 36, "difficulty": 12, "category": "Veda", "question": "Ktorý z týchto prvkov patrí medzi vzácne plyny?", "answers": ["Dusík", "Argón", "Chlór", "Vodík"], "correct": 1 },
+
+    { "id": 37, "difficulty": 13, "category": "História", "question": "V ktorom roku sa odohrala bitka pri Slavkove?", "answers": ["1805", "1812", "1815", "1799"], "correct": 0 },
+    { "id": 38, "difficulty": 13, "category": "Matematika", "question": "Koľko prvočísel je menších ako 20?", "answers": ["6", "7", "8", "9"], "correct": 2 },
+    { "id": 39, "difficulty": 13, "category": "História", "question": "Ktorý Slovák si v roku 1914 dal patentovať padák?", "answers": ["Jozef Murgaš", "Štefan Banič", "Aurel Stodola", "Ján Bahýľ"], "correct": 1 },
+
+    { "id": 40, "difficulty": 14, "category": "Veda", "question": "Ktorý chemický prvok má značku W?", "answers": ["Vanád", "Volfrám", "Titán", "Osmium"], "correct": 1 },
+    { "id": 41, "difficulty": 14, "category": "História", "question": "V ktorom roku bola vydaná listina Magna Charta?", "answers": ["1066", "1215", "1348", "1492"], "correct": 1 },
+    { "id": 42, "difficulty": 14, "category": "Geografia", "question": "Ako sa volá najhlbšie známe miesto v oceáne?", "answers": ["Portorická priekopa", "Challengerova hlbina", "Jávska priekopa", "Tongská priekopa"], "correct": 1 },
+
+    { "id": 43, "difficulty": 15, "category": "Veda", "question": "Ktorý fyzik ako prvý experimentálne dokázal existenciu elektromagnetických vĺn?", "answers": ["James Clerk Maxwell", "Heinrich Hertz", "Guglielmo Marconi", "Nikola Tesla"], "correct": 1 },
+    { "id": 44, "difficulty": 15, "category": "História", "question": "V ktorom roku bola založená Univerzita Istropolitana v Bratislave?", "answers": ["1348", "1465", "1526", "1635"], "correct": 1 },
+    { "id": 45, "difficulty": 15, "category": "Veda", "question": "Aké je protónové číslo zlata?", "answers": ["47", "78", "79", "82"], "correct": 2 }
+  ]
+}

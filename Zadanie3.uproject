@@ -3,6 +3,13 @@
 	"EngineAssociation": "{171DA595-44AB-197B-1FC0-C8B77604C52D}",
 	"Category": "",
 	"Description": "",
+	"Modules": [
+		{
+			"Name": "Zadanie3",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
 	"Plugins": [
 		{
 			"Name": "ModelingToolsEditorMode",
