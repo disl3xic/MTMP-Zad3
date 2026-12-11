@@ -45,6 +45,10 @@ public:
 	UPROPERTY(Config, EditAnywhere, Category = "Sounds")
 	TSoftObjectPtr<USoundBase> WinSound;
 
+	/** Volume of the background music, so that the one-shot effects stay audible over it. */
+	UPROPERTY(Config, EditAnywhere, Category = "Sounds", meta = (ClampMin = "0.0", ClampMax = "1.0"))
+	float MusicVolume = 0.4f;
+
 	/** Seconds between locking the final answer and revealing the correct one. */
 	UPROPERTY(Config, EditAnywhere, Category = "Timing", meta = (ClampMin = "0.0"))
 	float RevealDelay = 2.0f;

@@ -117,6 +117,14 @@ public:
 	UFUNCTION(BlueprintPure, Category = "Millionaire|Ladder")
 	static FText FormatPrize(int32 Prize);
 
+	/** Highest prize ever won on this computer (saved between sessions). */
+	UFUNCTION(BlueprintPure, Category = "Millionaire|Ladder")
+	int32 GetBestPrize() const { return BestPrize; }
+
+	/** True if the last finished game set a new best prize. */
+	UFUNCTION(BlueprintPure, Category = "Millionaire|Ladder")
+	bool WasNewBestPrize() const { return bNewBestPrize; }
+
 	// ---------------------------------------------------------------- Lifelines
 
 	/** Hides two random wrong answers. Returns their indices (empty if not possible). */
@@ -181,6 +189,9 @@ private:
 	UAudioComponent* PlayOneShot(const TSoftObjectPtr<USoundBase>& Sound);
 	void StopTension();
 
+	void LoadBestPrize();
+	void SaveBestPrize() const;
+
 	UPROPERTY()
 	TObjectPtr<UQuestionDatabase> Database;
 
@@ -199,6 +210,8 @@ private:
 	int32 CurrentLevel = 1;
 	int32 SelectedAnswer = INDEX_NONE;
 	int32 FinalPrize = 0;
+	int32 BestPrize = 0;
+	bool bNewBestPrize = false;
 
 	bool bFiftyFiftyUsed = false;
 	bool bAudienceUsed = false;

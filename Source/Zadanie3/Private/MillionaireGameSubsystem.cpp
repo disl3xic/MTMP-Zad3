@@ -2,6 +2,7 @@
 #include "Zadanie3.h"
 #include "QuestionDatabase.h"
 #include "MillionaireSettings.h"
+#include "MillionaireSaveGame.h"
 #include "Components/AudioComponent.h"
 #include "Engine/GameInstance.h"
 #include "Engine/World.h"
@@ -18,6 +19,8 @@ namespace MillionaireRules
 	};
 
 	static const int32 SafeLevels[] = { 5, 10 };
+
+	static const TCHAR* SaveSlot = TEXT("Millionaire");
 
 	static const TCHAR* AnswerLetters[4] = { TEXT("A"), TEXT("B"), TEXT("C"), TEXT("D") };
 
@@ -36,6 +39,7 @@ void UMillionaireGameSubsystem::Initialize(FSubsystemCollectionBase& Collection)
 
 	Database = NewObject<UQuestionDatabase>(this);
 	ReloadQuestions();
+	LoadBestPrize();
 }
 
 void UMillionaireGameSubsystem::Deinitialize()
@@ -76,6 +80,7 @@ bool UMillionaireGameSubsystem::StartNewGame()
 	CurrentLevel = 1;
 	SelectedAnswer = INDEX_NONE;
 	FinalPrize = 0;
+	bNewBestPrize = false;
 	Outcome = EMillionaireOutcome::None;
 	Phase = EMillionairePhase::Idle;
 	bFiftyFiftyUsed = false;
@@ -218,14 +223,22 @@ void UMillionaireGameSubsystem::FinishGame(EMillionaireOutcome InOutcome, int32 
 {
 	ClearTimers();
 	StopTension();
-	StopMusic();
 
 	Phase = EMillionairePhase::GameOver;
 	Outcome = InOutcome;
 	FinalPrize = Prize;
 
+	bNewBestPrize = FinalPrize > BestPrize;
+	if (bNewBestPrize)
+	{
+		BestPrize = FinalPrize;
+		SaveBestPrize();
+	}
+
 	if (Outcome == EMillionaireOutcome::Won)
 	{
+		// The win fanfare plays alone; the background music keeps running otherwise.
+		StopMusic();
 		PlayOneShot(GetDefault<UMillionaireSettings>()->WinSound);
 	}
 
@@ -485,16 +498,24 @@ void UMillionaireGameSubsystem::PlayMenuMusic()
 
 void UMillionaireGameSubsystem::PlayMusic(const TSoftObjectPtr<USoundBase>& Sound)
 {
+	USoundBase* Loaded = Sound.IsNull() ? nullptr : Sound.LoadSynchronous();
+
+	// The same track keeps playing (e.g. one background music for menu and game).
+	if (Loaded != nullptr && IsValid(MusicComponent) && MusicComponent->Sound == Loaded && MusicComponent->IsPlaying())
+	{
+		return;
+	}
+
 	StopMusic();
 
-	USoundBase* Loaded = Sound.IsNull() ? nullptr : Sound.LoadSynchronous();
 	UWorld* World = GetGameInstance() ? GetGameInstance()->GetWorld() : nullptr;
 	if (Loaded == nullptr || World == nullptr)
 	{
 		return;
 	}
 
-	MusicComponent = UGameplayStatics::CreateSound2D(World, Loaded, 1.0f, 1.0f, 0.0f, nullptr, /*bPersistAcrossLevelTransition*/ true, /*bAutoDestroy*/ false);
+	const float Volume = GetDefault<UMillionaireSettings>()->MusicVolume;
+	MusicComponent = UGameplayStatics::CreateSound2D(World, Loaded, Volume, 1.0f, 0.0f, nullptr, /*bPersistAcrossLevelTransition*/ true, /*bAutoDestroy*/ false);
 	if (MusicComponent != nullptr)
 	{
 		MusicComponent->Play();
@@ -530,4 +551,32 @@ void UMillionaireGameSubsystem::StopTension()
 		TensionComponent->Stop();
 	}
 	TensionComponent = nullptr;
+}
+
+// ==================================================================== Best prize
+
+void UMillionaireGameSubsystem::LoadBestPrize()
+{
+	BestPrize = 0;
+	if (UGameplayStatics::DoesSaveGameExist(MillionaireRules::SaveSlot, 0))
+	{
+		if (const UMillionaireSaveGame* Save = Cast<UMillionaireSaveGame>(UGameplayStatics::LoadGameFromSlot(MillionaireRules::SaveSlot, 0)))
+		{
+			BestPrize = FMath::Max(0, Save->BestPrize);
+		}
+	}
+}
+
+void UMillionaireGameSubsystem::SaveBestPrize() const
+{
+	UMillionaireSaveGame* Save = Cast<UMillionaireSaveGame>(UGameplayStatics::CreateSaveGameObject(UMillionaireSaveGame::StaticClass()));
+	if (Save == nullptr)
+	{
+		return;
+	}
+	Save->BestPrize = BestPrize;
+	if (!UGameplayStatics::SaveGameToSlot(Save, MillionaireRules::SaveSlot, 0))
+	{
+		UE_LOG(LogMillionaire, Warning, TEXT("Could not save the best prize."));
+	}
 }
