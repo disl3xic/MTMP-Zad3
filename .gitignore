@@ -53,3 +53,6 @@ Thumbs.db
 
 # Obsidian vault settings
 .obsidian/
+
+# Hand-in outputs (build, zips)
+Odovzdanie/
