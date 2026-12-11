@@ -50,3 +50,4 @@
 - Balenie: `Data` presunuté z „Non-Asset Directories to Package“ na „…To Copy“, aby bol `Questions.json` v zabalenej hre editovateľný.
 - Wiki: 00 (odkaz na dokument), 02 (rozsah – rekord), 06, 08, 10 (prezentácia).
 - Súbory: `Docs/**`, `Config/DefaultGame.ini`.
+- Sprievodný dokument prevedený do Wordu: `Docs/Sprievodny_dokument.docx` (A4, Calibri, číslovanie strán, 6 strán). Vygenerovaný z Markdown skriptom (knižnica `docx` pre Node.js), skontrolovaný prevodom do PDF. Ďalej sa upravuje iba vo Worde.

@@ -15,4 +15,4 @@ Jediný zdroj pravdy o projekte. Na začiatku každej session čítaj najprv tú
 | [09-devlog.md](09-devlog.md) | Denník vývoja – čo sa kedy zmenilo. |
 | [10-presentation.md](10-presentation.md) | Body na prezentáciu projektu. |
 
-Odovzdávaný dokument: [../Sprievodny_dokument.md](../Sprievodny_dokument.md) (zostavený z tejto wiki).
+Odovzdávaný dokument: **`Docs/Sprievodny_dokument.docx`** (Word, upravuje ho študent). Pôvodná verzia v Markdown: [../Sprievodny_dokument.md](../Sprievodny_dokument.md) – po úpravách vo Worde už nie je aktuálna.
