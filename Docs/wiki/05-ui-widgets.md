@@ -25,8 +25,8 @@ Prechod = `Create Widget` novej obrazovky + `Add to Viewport` + `Remove from Par
 ## Widgety
 
 ### `WBP_MainMenu`
-- Prvky: `Background`, `TxtTitle` „MILIONÁR“, `TxtSubtitle`, `MenuBox` (`BtnPlay` „Hrať“, `BtnRules` „Pravidlá“, `BtnQuit` „Koniec“), `TxtError` (skrytý), `TxtFooter`.
-- `Construct`: `PlayMenuMusic`; ak `AreQuestionsLoaded` = false → `TxtError` = `GetQuestionsLoadError`, zobrazí sa a `BtnPlay` sa zakáže.
+- Prvky: `Background`, `TxtTitle` „MILIONÁR“, `TxtSubtitle`, `MenuBox` (`BtnPlay` „Hrať“, `BtnRules` „Pravidlá“, `BtnQuit` „Koniec“), `TxtBest` „Najlepšia výhra: X €“ (zlatý), `TxtError` (skrytý), `TxtFooter`.
+- `Construct`: `PlayMenuMusic`, `TxtBest` = `GetBestPrize`; ak `AreQuestionsLoaded` = false → `TxtError` = `GetQuestionsLoadError`, zobrazí sa a `BtnPlay` sa zakáže.
 - Hrať → `WBP_Game`, Pravidlá → `WBP_Rules`, Koniec → `Quit Game`.
 
 ### `WBP_Rules`
@@ -35,7 +35,7 @@ Prechod = `Create Widget` novej obrazovky + `Add to Viewport` + `Remove from Par
 ### `WBP_Game`
 - Prvky:
   - `LadderPanel` vpravo: `LadderBox` s riadkami `Row15`…`Row1` (Border + `TxtRowN` „N  suma“). Istoty (5, 10) a milión sú biele, ostatné oranžové.
-  - `LifelineBar` vľavo hore: `Btn5050`, `BtnAudience`, `BtnPhone`.
+  - `LifelineBar` vľavo hore: `Btn5050`, `BtnAudience`, `BtnPhone`. V každom je `Overlay` s textom (`Txt5050`…) a červeným „X“ (`X5050`, `XAudience`, `XPhone`, predvolene skryté).
   - `BtnWalkAway` „Odstúpiť“ vľavo dole.
   - `TxtLevelInfo` „Otázka N z 15 • hrá sa o X €“.
   - `QuestionPanel` s `TxtQuestion`.
@@ -48,6 +48,7 @@ Prechod = `Create Widget` novej obrazovky + `Add to Viewport` + `Remove from Par
   - `OnGameOver`: odviaže udalosti, otvorí `WBP_Result`.
   - `BtnA`–`BtnD` → `SubmitAnswer(0–3)`.
   - `Btn5050` → `UseFiftyFifty`, vrátené indexy odpovedí sa skryjú.
+  - **Vyčerpaný žolík:** po použití sa zobrazí červené „X“ a text žolíka má priehľadnosť 0,35 (tlačidlo je zakázané). Platí až do konca hry.
   - `BtnAudience` / `BtnPhone` → ak `CanInteract` a žolík nie je použitý: zakáže tlačidlo a otvorí popup (Z-order 10).
   - `BtnWalkAway` → `WalkAway`.
 
@@ -60,7 +61,7 @@ Prechod = `Create Widget` novej obrazovky + `Add to Viewport` + `Remove from Par
 - `Construct`: `TxtMessage` = `UsePhoneFriend`.
 
 ### `WBP_Result`
-- `TxtResultTitle`, `TxtPrize` „Vaša výhra: X €“, `BtnAgain` „Hrať znova“, `BtnMenu` „Menu“.
+- `TxtResultTitle`, `TxtPrize` „Vaša výhra: X €“, `TxtRecord` „Nový rekord!“ (zobrazí sa podľa `WasNewBestPrize`), `BtnAgain` „Hrať znova“, `BtnMenu` „Menu“.
 - `Construct`: podľa `GetOutcome` – „Gratulujeme! Vyhrali ste milión!“ / „Nesprávna odpoveď. Koniec hry.“ / „Odstúpili ste z hry.“
 
 ## Overené v PIE (2026-12-07)

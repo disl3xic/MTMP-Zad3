@@ -29,3 +29,11 @@
 ## 2026-12-11 – Oprava asociácie enginu
 - Projekt sa pri otváraní pýtal na konverziu (verzia „?“). `EngineAssociation` zmenený z GUID na `"5.8"`.
 - Súbory: `Zadanie3.uproject`, `Docs/wiki/07, 09`.
+
+## 2026-12-11 – Fáza 3 (časť 1): najlepšia výhra, hudba, vyčerpané žolíky
+- C++: `UMillionaireSaveGame` (`BestPrize`), `GetBestPrize`, `WasNewBestPrize`, uloženie v `FinishGame`; nastavenie `MusicVolume`; rovnaká hudba sa nereštartuje; hudba sa na konci hry zastaví iba pri výhre. Build bez chýb a varovaní.
+- `WBP_Game`: žolíky zabalené do `Overlay` s červeným „X“, po použití X + priehľadný text.
+- `WBP_MainMenu`: `TxtBest` „Najlepšia výhra“. `WBP_Result`: `TxtRecord` „Nový rekord!“.
+- Test v PIE: najlepšia výhra v menu, X po 50:50 ostáva aj na ďalšej otázke, výsledok bez rekordu pri nižšej výhre.
+- Zvuky: čaká sa na súbory od študenta (Mixkit/Pixabay).
+- Súbory: `Source/Zadanie3/**`, `Content/UI/WBP_Game, WBP_MainMenu, WBP_Result`, `Docs/wiki/03, 05, 07, 09`.

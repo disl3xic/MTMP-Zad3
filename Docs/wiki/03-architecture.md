@@ -56,6 +56,7 @@ Subsystém sa vytvorí automaticky s GameInstance a pri inicializácii načíta 
 | `GetPhase()`, `CanInteract()` | Pure | Stav pre zapínanie/vypínanie tlačidiel |
 | `GetOutcome()`, `GetFinalPrize()` | Pure | Výsledok poslednej hry |
 | `IsAnswerHidden(int32)` | Pure | Odpoveď skrytá žolíkom 50:50 |
+| `GetBestPrize()`, `WasNewBestPrize()` | Pure | Najlepšia výhra (uložená v `Saved/SaveGames/Millionaire.sav` cez `UMillionaireSaveGame`) a či ju posledná hra prekonala |
 
 ### Rebríček
 | Funkcia | Typ | Popis |
@@ -84,7 +85,7 @@ Subsystém sa vytvorí automaticky s GameInstance a pri inicializácii načíta 
 | `PlayMenuMusic()` | Spustí hudbu menu (volá hlavné menu) |
 | `StopMusic()` | Zastaví hudbu |
 
-Ostatné zvuky (hudba otázky, napätie, správne, zle, žolík, výhra) spúšťa subsystém sám.
+Ostatné zvuky (hudba otázky, napätie, správne, zle, žolík, výhra) spúšťa subsystém sám. Ak je hudba menu a hry ten istý zvuk, hrá plynulo ďalej (nereštartuje sa); hlasitosť hudby určuje `MusicVolume` (predvolene 0,4). Hudba sa zastaví iba pri výhre milióna (fanfára).
 
 ### Udalosti (BlueprintAssignable)
 | Delegát | Parametre |

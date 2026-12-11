@@ -38,3 +38,12 @@
 - SlateInspector `Click` v PIE tlačidlo iba zameria, aktivuje ho až `PressKey Enter`.
 - Po zmene `Content/Data/Questions.json` sa editor môže pýtať na import – zvoliť „Don't Import“ (JSON nie je asset).
 - **„Convert Project“ pri otváraní / verzia „?“:** `EngineAssociation` v `Zadanie3.uproject` bol GUID neregistrovaného zdrojového buildu enginu. Opravené na `"5.8"` (identifikátor enginu nainštalovaného cez Epic Launcher).
+
+## Fáza 3 – zvuky a vylepšenia
+- **Rozhodnutia študenta:** zvuky z Mixkit/Pixabay (stiahne študent), z navrhnutých vylepšení iba **najlepšia výhra** (SaveGame). Animácie, potvrdenie odstúpenia a klávesové skratky zatiaľ nie.
+- **Jedna hudba pre menu aj hru:** `PlayMusic` nereštartuje rovnaký zvuk, ktorý už hrá.
+- **Hlasitosť hudby 0,4** (`MusicVolume`), aby bol potlesk a vzdych počuť.
+- **Vyčerpaný žolík = červené „X“ + priehľadný text**, nie iba zakázané tlačidlo – zakázaný štýl vyzerá skoro rovnako a žolíky sú zakázané aj počas odhaľovania odpovede.
+- Mixkit nemá zvuk „vzdych“ – odporúčané hľadať na Pixabay („crowd aww“).
+- V DSL `if` (vetvenie) za ktorým nasledujú ďalšie príkazy sa nedá spojiť – namiesto vetvenia `Widget|ToVisibility(Boolean)` a `Math|Conversions|ToFloat(Boolean)`.
+- `StartPIE` nejde volať v `execute_tool_script` („PIE ended before warmup“) – volať samostatne.
