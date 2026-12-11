@@ -37,3 +37,10 @@
 - Test v PIE: najlepšia výhra v menu, X po 50:50 ostáva aj na ďalšej otázke, výsledok bez rekordu pri nižšej výhre.
 - Zvuky: čaká sa na súbory od študenta (Mixkit/Pixabay).
 - Súbory: `Source/Zadanie3/**`, `Content/UI/WBP_Game, WBP_MainMenu, WBP_Result`, `Docs/wiki/03, 05, 07, 09`.
+
+## 2026-12-11 – Fáza 3 (časť 2): zvuky a balenie
+- Študent vybral a stiahol zvuky (Mixkit, Pixabay) do `Audio_src/` a importoval ich do `Content/Audio/`.
+- Premenované na `S_Music_EpicGames` (Looping), `S_Correct_Applause`, `S_Wrong_CrowdShocked`; priradené v Project Settings > Game > Milionár.
+- Packaging: `Data` ako non-asset adresár, `/Game/Audio` v „Directories to Always Cook“.
+- Zdroje, autori, odkazy a licencie zvukov zapísané v `08-sources-and-ai.md`.
+- Súbory: `Audio_src/*`, `Content/Audio/*`, `Config/DefaultGame.ini`, `Docs/wiki/06, 07, 08, 09`.

@@ -47,3 +47,6 @@
 - Mixkit nemá zvuk „vzdych“ – odporúčané hľadať na Pixabay („crowd aww“).
 - V DSL `if` (vetvenie) za ktorým nasledujú ďalšie príkazy sa nedá spojiť – namiesto vetvenia `Widget|ToVisibility(Boolean)` a `Math|Conversions|ToFloat(Boolean)`.
 - `StartPIE` nejde volať v `execute_tool_script` („PIE ended before warmup“) – volať samostatne.
+- MCP nemá nástroj na import súborov – zvuky importoval študent pretiahnutím do Content Drawer. MP3 aj WAV sa v UE 5.8 importujú ako `SoundWave`.
+- `AssetTools.create_folder` vytvoril priečinok `NewFolder` namiesto zadaného názvu – premenovaný cez `AssetTools.move`.
+- Zvuky sa nastavujú cez ConfigSettingsToolset (Project / Game / sekcia `Millionaire`), zapisujú sa do `Config/DefaultGame.ini`.

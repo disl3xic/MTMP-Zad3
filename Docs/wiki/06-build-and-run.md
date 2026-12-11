@@ -13,7 +13,9 @@
 Otvoriť `Zadanie3.uproject` (otvorí sa mapa `L_Millionaire`), stlačiť Play. Hra začína hlavným menu.
 
 ## Balenie (package)
-JSON musí byť v Project Settings > Packaging > „Additional Non-Asset Directories to Package“ ako `Data`.
+Nastavené (2026-12-11) v `Config/DefaultGame.ini`:
+- Project Settings > Packaging > „Additional Non-Asset Directories to Package“: `Data` (otázky `Questions.json`).
+- „Additional Asset Directories to Cook“: `/Game/Audio` (zvuky sú v nastaveniach iba ako soft referencie, bez toho by sa nezabalili).
 
 ## Prvé otvorenie po pridaní C++
 Po pridaní modulu `Zadanie3` treba projekt najprv zbuildovať príkazom vyššie (alebo potvrdiť rebuild pri otvorení `.uproject`). Build trvá cca 2 minúty prvýkrát, potom sekundy.
@@ -21,4 +23,4 @@ Po pridaní modulu `Zadanie3` treba projekt najprv zbuildovať príkazom vyšši
 > Pozor v Git Bash: cesta k `Build.bat` obsahuje medzeru – spúšťať cez PowerShell (`& "C:\Program Files\...\Build.bat" ...`).
 
 ## Nastavenia hry
-Project Settings > Game > **Milionár**: zvuky a oneskorenia (`RevealDelay`, `NextQuestionDelay`, predvolene 2 s).
+Project Settings > Game > **Milionár**: zvuky (MenuMusic = QuestionMusic = `S_Music_EpicGames`, CorrectSound = `S_Correct_Applause`, WrongSound = `S_Wrong_CrowdShocked`, ostatné prázdne), `MusicVolume` 0,4 a oneskorenia (`RevealDelay`, `NextQuestionDelay`, predvolene 2 s).
