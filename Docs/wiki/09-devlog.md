@@ -25,3 +25,7 @@
 - Test v PIE: menu, otázky, správna odpoveď, 50:50, Publikum, Telefón, Odstúpiť, výsledok, Hrať znova – funguje.
 - Opravy: `Set Input Mode UI Only` bez fokus widgetu, zalamovanie textu odpovedí, obrysy riadkov rebríčka, tlačidlo „Odstúpiť“ presunuté vľavo dole (prekrývalo „Telefón“).
 - Súbory: `Content/UI/**`, `Content/Blueprints/BP_MillionaireGameMode`, `Content/Maps/L_Millionaire`, `Config/DefaultEngine.ini`, `Docs/wiki/05, 06, 07, 08, 09`.
+
+## 2026-12-11 – Oprava asociácie enginu
+- Projekt sa pri otváraní pýtal na konverziu (verzia „?“). `EngineAssociation` zmenený z GUID na `"5.8"`.
+- Súbory: `Zadanie3.uproject`, `Docs/wiki/07, 09`.

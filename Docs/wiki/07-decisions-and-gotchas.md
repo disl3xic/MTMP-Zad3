@@ -37,3 +37,4 @@
 - ObjectTools `set_properties` prijíma `values` ako JSON reťazec; sloty widgetov sú objekty `...:WidgetTree.<Rodič>.CanvasPanelSlot_N` (cestu vráti `GetWidgets`), nie `<Widget>.Slot`.
 - SlateInspector `Click` v PIE tlačidlo iba zameria, aktivuje ho až `PressKey Enter`.
 - Po zmene `Content/Data/Questions.json` sa editor môže pýtať na import – zvoliť „Don't Import“ (JSON nie je asset).
+- **„Convert Project“ pri otváraní / verzia „?“:** `EngineAssociation` v `Zadanie3.uproject` bol GUID neregistrovaného zdrojového buildu enginu. Opravené na `"5.8"` (identifikátor enginu nainštalovaného cez Epic Launcher).
