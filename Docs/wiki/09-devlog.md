@@ -51,3 +51,8 @@
 - Wiki: 00 (odkaz na dokument), 02 (rozsah – rekord), 06, 08, 10 (prezentácia).
 - Súbory: `Docs/**`, `Config/DefaultGame.ini`.
 - Sprievodný dokument prevedený do Wordu: `Docs/Sprievodny_dokument.docx` (A4, Calibri, číslovanie strán, 6 strán). Vygenerovaný z Markdown skriptom (knižnica `docx` pre Node.js), skontrolovaný prevodom do PDF. Ďalej sa upravuje iba vo Worde.
+
+## 2026-12-11 – Odovzdanie
+- Oprava cooku: `GameFeatureData` v Asset Manager (`Config/DefaultGame.ini`).
+- Zabalená hra Win64 Shipping (`BuildCookRun`), otestovaná: menu, otázka z JSON, rebríček, žolíky; slovenská diakritika v poriadku.
+- Súbory na odovzdanie v `Odovzdanie/` (mimo gitu): `Zadanie3_build.zip` (410 MB), `Zadanie3_projekt.zip` (108 MB, bez Binaries/Intermediate/Saved/DerivedDataCache), `Zadanie3_screenshot.png`, `Zadanie3_opis.pdf` (+ `.docx`).

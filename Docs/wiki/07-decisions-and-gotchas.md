@@ -50,3 +50,5 @@
 - MCP nemá nástroj na import súborov – zvuky importoval študent pretiahnutím do Content Drawer. MP3 aj WAV sa v UE 5.8 importujú ako `SoundWave`.
 - `AssetTools.create_folder` vytvoril priečinok `NewFolder` namiesto zadaného názvu – premenovaný cez `AssetTools.move`.
 - Zvuky sa nastavujú cez ConfigSettingsToolset (Project / Game / sekcia `Millionaire`), zapisujú sa do `Config/DefaultGame.ini`.
+- **Cook zlyhal (ExitCode 25):** „Asset Manager settings do not include an entry for assets of type GameFeatureData“ – plugin GameFeatures (zapnutý s nástrojmi MCP) vyžaduje v Project Settings > Asset Manager typ `GameFeatureData` (`/Script/GameFeatures.GameFeatureData`, adresár `/Game/Unused`, AlwaysCook). Doplnené do `Config/DefaultGame.ini`.
+- Pri prvom balení Windows Firewall zobrazí výzvu pre UnrealPak – sieť nie je potrebná, stačí „Cancel“.
