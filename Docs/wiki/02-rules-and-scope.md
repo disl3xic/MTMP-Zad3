@@ -42,7 +42,7 @@ Prípojné body: hudba v menu, hudba počas otázky, napätie pri konečnej odpo
 - Minimálne 45 otázok (3 na každú úroveň).
 
 ## Mimo rozsahu
-- Multiplayer, online rebríčky, ukladanie skóre
+- Multiplayer, online rebríčky (lokálne sa ukladá iba najlepšia výhra – doplnené vo fáze 3 na želanie študenta)
 - Časový limit na odpoveď
 - Hlasový moderátor, 3D scéna, animované postavy
 - Ďalšie žolíky (napr. výmena otázky)

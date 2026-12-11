@@ -14,3 +14,5 @@ Jediný zdroj pravdy o projekte. Na začiatku každej session čítaj najprv tú
 | [08-sources-and-ai.md](08-sources-and-ai.md) | Externé zdroje (licencie) a deklarácia využitia AI. |
 | [09-devlog.md](09-devlog.md) | Denník vývoja – čo sa kedy zmenilo. |
 | [10-presentation.md](10-presentation.md) | Body na prezentáciu projektu. |
+
+Odovzdávaný dokument: [../Sprievodny_dokument.md](../Sprievodny_dokument.md) (zostavený z tejto wiki).

@@ -44,3 +44,9 @@
 - Packaging: `Data` ako non-asset adresár, `/Game/Audio` v „Directories to Always Cook“.
 - Zdroje, autori, odkazy a licencie zvukov zapísané v `08-sources-and-ai.md`.
 - Súbory: `Audio_src/*`, `Content/Audio/*`, `Config/DefaultGame.ini`, `Docs/wiki/06, 07, 08, 09`.
+
+## 2026-12-11 – Fáza 4: dokumentácia
+- `Docs/Sprievodny_dokument.md` – sprievodný dokument (úvod, ovládanie a pravidlá, architektúra, formát otázok, nad rámec, zdroje, deklarácia AI ako prvý agentický projekt).
+- Balenie: `Data` presunuté z „Non-Asset Directories to Package“ na „…To Copy“, aby bol `Questions.json` v zabalenej hre editovateľný.
+- Wiki: 00 (odkaz na dokument), 02 (rozsah – rekord), 06, 08, 10 (prezentácia).
+- Súbory: `Docs/**`, `Config/DefaultGame.ini`.

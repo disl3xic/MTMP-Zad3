@@ -14,7 +14,7 @@ Otvoriť `Zadanie3.uproject` (otvorí sa mapa `L_Millionaire`), stlačiť Play. 
 
 ## Balenie (package)
 Nastavené (2026-12-11) v `Config/DefaultGame.ini`:
-- Project Settings > Packaging > „Additional Non-Asset Directories to Package“: `Data` (otázky `Questions.json`).
+- Project Settings > Packaging > **„Additional Non-Asset Directories To Copy“**: `Data` – `Questions.json` sa skopíruje ako obyčajný súbor do `<Build>/Zadanie3/Content/Data/`, takže otázky sa dajú meniť aj v zabalenej hre (pôvodne bolo „…to Package“, čo by súbor zabalilo do .pak).
 - „Additional Asset Directories to Cook“: `/Game/Audio` (zvuky sú v nastaveniach iba ako soft referencie, bez toho by sa nezabalili).
 
 ## Prvé otvorenie po pridaní C++
