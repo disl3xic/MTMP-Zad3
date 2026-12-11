@@ -14,7 +14,7 @@ Pôvodné súbory sú v `Audio_src/`, importované assety v `Content/Audio/`: `S
 |---|---|---|---|---|
 | `mixkit-epic-games-76.mp3` | „Epic Games“ – Ahjay Stelino (Mixkit), 1:39 | Hudba v pozadí (menu aj hra, opakuje sa) | https://mixkit.co/free-stock-music/tag/games/ (zoznam skladieb; Mixkit nemá stránku pre jednotlivú skladbu) | Mixkit Stock Music Free License – https://mixkit.co/license/#musicFree |
 | `mixkit-small-group-moderate-applause-505.wav` | „Small group moderate applause“ (Mixkit), 0:06 | Potlesk po správnej odpovedi | https://mixkit.co/free-sound-effects/applause/ | Mixkit Sound Effects Free License – https://mixkit.co/license/#sfxFree |
-| `universfield-crowd-shocked-reaction-352766.mp3` | „Crowd Shocked Reaction“ – Universfield (Pixabay), 0:03 | Reakcia publika po nesprávnej odpovedi | https://pixabay.com/sound-effects/crowd-shocked-reaction-352766/ (autor: https://pixabay.com/users/universfield-28281460/) | Pixabay Content License – https://pixabay.com/service/license-summary/ (bezplatné použitie aj bez uvedenia autora, zakázaný samostatný predaj/distribúcia nezmeneného obsahu) |
+| `universfield-crowd-shocked-reaction-352766.mp3` | „Crowd Shocked Reaction“ – Universfield (Pixabay), 0:03 | Reakcia publika po nesprávnej odpovedi | https://pixabay.com/sound-effects/people-crowd-shocked-reaction-352766/ (autor: https://pixabay.com/users/universfield-28281460/) | Pixabay Content License – https://pixabay.com/service/license-summary/ (bezplatné použitie aj bez uvedenia autora, zakázaný samostatný predaj/distribúcia nezmeneného obsahu) |
 
 Zvuky vybral a stiahol študent, AI (Claude Code) navrhla zdroje a overila názvy, autorov a odkazy (2026-12-11).
 
